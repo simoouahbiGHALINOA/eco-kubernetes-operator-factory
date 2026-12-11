@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-kubernetes-operator-factory",
+  "iv": "p6UqcqWC8ZJUCBdD",
+  "authTag": "snZRHllXl1YF736Yaqshcg",
+  "ciphertext": "XEiFxGw4FzJJFYGX43-7ZmvfxAr5DjVUqh9XbFjqO-HGqAYcfw3xMxU0r7Y_X3PEbld_XyR7r2e7MKw8LfwWwUEXaGi6pbLNLKYEdNcrNTincG2rzOErbsfQnNNDTBJuUdoIjk_-WzcgvvJNwL3jn0oyPMVTy_PlNt4lLsuR_89qJSuQOo3YchripHqw0_ZrKITHkAW8YfEexji6e98cM9IRW42X-OpRRz5JFKLA34m1zJTkAzHxIT_w13SGimvaJRjaI4LaSKwapJaYeJyufKKk4aqklcqaBTs-g-pjyIZFBsKqRrrzTLmYJQGr75S3eKVotgk1J6H-AgJR1qS54LTxIsuuAVWjKw6fnqFvYBlUKpLtwbzRoFnGxM4L7YX1reD8NkRuDby_IbyyHu-5sDbgK-VOd3hdu02AOLnDvak3Z-QAM9Hn76tvoqY5SB2c7C4OG_KK-ieAAUjQNMukchcMUXtsd2TsqwZ5BtUYoEX_SfVuaXm5OTMY7FQe45jLJ4st5QoweI-Db2vWdxeuhFehcEq5Fw5lQ06e-RpfR9uVw64ZUteCmVAPtKVxZ0yNLrKctD_ZN_qtoNcyj4wybDFUia_tjxGAACOWt9NrepUUwbkFIVeARFgIEZOhj_Wo28Sv-gisR36DahHeL6wb-DX01h4J-5Ep9_aWkKKnMyaHYt4tGk5deEVKIWdbf3d8TYh-rftCLuRomYUZweirRJFbVt2KKJ42TynGvu8kvTQOO2HAvQ-YsrHkFwecMGwLn-4WdwncmKipkNxRIbJXGOXrJg",
+  "encryptedAt": "2026-12-11T08:46:25.487Z"
+}
